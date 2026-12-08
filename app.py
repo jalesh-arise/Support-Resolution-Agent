@@ -36,9 +36,10 @@ def api_state():
     }
 
 
-app.mount("/static", StaticFiles(directory="static"), name="static")
-
-
 @app.get("/")
 def serve_ui():
     return FileResponse("static/index.html")
+
+
+# Serve static files at root so relative paths (./style.css, ./app.js) work on both FastAPI and Netlify
+app.mount("/", StaticFiles(directory="static"), name="static")
