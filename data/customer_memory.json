@@ -1,0 +1,22 @@
+{
+  "aarav.sharma@example.com": {
+    "refunds_last_30_days": 0,
+    "risk_level": "LOW",
+    "history": []
+  },
+  "priya.verma@example.com": {
+    "refunds_last_30_days": 1,
+    "risk_level": "LOW",
+    "history": ["ORD-0991"]
+  },
+  "rohan.das@example.com": {
+    "refunds_last_30_days": 3,
+    "risk_level": "HIGH",
+    "history": ["ORD-1011", "ORD-1024", "ORD-1039"]
+  },
+  "meera.nair@example.com": {
+    "refunds_last_30_days": 0,
+    "risk_level": "LOW",
+    "history": []
+  }
+}

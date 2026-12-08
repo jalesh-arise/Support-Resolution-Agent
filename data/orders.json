@@ -1,0 +1,54 @@
+[
+  {
+    "order_id": "ORD-1042",
+    "customer_email": "aarav.sharma@example.com",
+    "customer_name": "Aarav Sharma",
+    "item": "Noise-Cancelling Wireless Headphones",
+    "delivery_date": "2026-12-04",
+    "subtotal_inr": 4000,
+    "tax_inr": 720,
+    "shipping_inr": 100,
+    "discount_inr": 300,
+    "total_paid_inr": 4520,
+    "status": "DELIVERED"
+  },
+  {
+    "order_id": "ORD-1055",
+    "customer_email": "priya.verma@example.com",
+    "customer_name": "Priya Verma",
+    "item": "Mechanical Keyboard (RGB)",
+    "delivery_date": "2026-11-20",
+    "subtotal_inr": 3200,
+    "tax_inr": 576,
+    "shipping_inr": 0,
+    "discount_inr": 200,
+    "total_paid_inr": 3576,
+    "status": "DELIVERED"
+  },
+  {
+    "order_id": "ORD-1088",
+    "customer_email": "rohan.das@example.com",
+    "customer_name": "Rohan Das",
+    "item": "USB-C Multiport Hub",
+    "delivery_date": "2026-12-06",
+    "subtotal_inr": 1800,
+    "tax_inr": 324,
+    "shipping_inr": 80,
+    "discount_inr": 0,
+    "total_paid_inr": 2204,
+    "status": "DELIVERED"
+  },
+  {
+    "order_id": "ORD-1091",
+    "customer_email": "meera.nair@example.com",
+    "customer_name": "Meera Nair",
+    "item": "Fountain Pen Brass Edition",
+    "delivery_date": "2026-12-05",
+    "subtotal_inr": 2500,
+    "tax_inr": 450,
+    "shipping_inr": 60,
+    "discount_inr": 250,
+    "total_paid_inr": 2760,
+    "status": "DELIVERED"
+  }
+]
